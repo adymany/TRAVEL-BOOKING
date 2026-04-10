@@ -2,12 +2,11 @@
   "name": "travel-booking-server",
   "version": "1.0.0",
   "description": "Simple MERN backend for travel booking website",
-  "main": "src/index.js",
+  "main": "server.js",
   "type": "module",
   "scripts": {
-    "dev": "nodemon src/index.js",
-    "start": "node src/index.js",
-    "seed": "node src/seed/seedTours.js"
+    "dev": "nodemon server.js",
+    "start": "node server.js"
   },
   "dependencies": {
     "cors": "^2.8.5",
